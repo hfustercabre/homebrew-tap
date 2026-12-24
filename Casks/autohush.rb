@@ -4,8 +4,8 @@
 #
 # AutoHush's Scripts/update-tap.sh sets version and sha256 for each release.
 cask "autohush" do
-  version "1.4.20"
-  sha256 "4ddd18794dc208a431671c5ee16e49af0ea0fc5d596aaf52a6fb5c00668f13f2"
+  version "1.4.21"
+  sha256 "033ca9290d341a812989ee2b69172f1c0f5347a091d8e84d5ce8452ea0955b9d"
 
   url "https://github.com/hfustercabre/AutoHush/releases/download/v#{version}/AutoHush-#{version}.dmg"
   name "AutoHush"
